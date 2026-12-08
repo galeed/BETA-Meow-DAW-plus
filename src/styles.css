@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "@fontsource/syne/latin-600.css";
+@import "@fontsource/syne/latin-700.css";
+@import "@fontsource/syne/latin-800.css";
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "@fontsource/ibm-plex-mono/latin-500.css";
+
+@theme {
+  --color-ink: #09080b;
+  --color-surface: #141218;
+  --color-raised: #221e28;
+  --color-fg: #f4efe8;
+  --color-muted: #b7aba2;
+  --color-primary: #ff7a32;
+  --color-honey: #ffd36a;
+  --color-line: #342e3a;
+  --color-danger: #ff6b5a;
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-ink);
+    color: var(--color-fg);
+    font-family: var(--font-display);
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button,
+  [role="button"] {
+    transition:
+      background-color 160ms ease,
+      color 160ms ease,
+      border-color 160ms ease,
+      transform 160ms ease;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  .daw-range {
+    appearance: none;
+    height: 2.75rem;
+    width: 100%;
+    background: transparent;
+  }
+
+  .daw-range::-webkit-slider-runnable-track {
+    height: 0.35rem;
+    background: var(--color-line);
+    border-radius: 999px;
+  }
+
+  .daw-range::-moz-range-track {
+    height: 0.35rem;
+    background: var(--color-line);
+    border-radius: 999px;
+  }
+
+  .daw-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: -0.45rem;
+    border-radius: 999px;
+    background: var(--color-primary);
+    border: 2px solid var(--color-ink);
+  }
+
+  .daw-range::-moz-range-thumb {
+    width: 1.25rem;
+    height: 1.25rem;
+    border-radius: 999px;
+    background: var(--color-primary);
+    border: 2px solid var(--color-ink);
+  }
+}
+
+@keyframes meow-pulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.live-dot {
+  animation: meow-pulse 1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  [role="button"] {
+    transition: none;
+  }
+
+  .live-dot {
+    animation: none;
+  }
+}

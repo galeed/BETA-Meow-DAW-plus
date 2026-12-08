@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Meow DAW App",
+      "hasCanvas": false,
+      "bodyTextLen": 1355,
+      "bodyTextHash": "de0a6d6df7730da4f5e8361829607ab41b91bae14ef62c6c86d660b95cc4654d",
+      "bodyTextPrefix": "MEOW DAW Progresiones, reverse bass y export Nombre del proyecto",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Meow DAW App",
+      "hasCanvas": false,
+      "bodyTextLen": 1355,
+      "bodyTextHash": "de0a6d6df7730da4f5e8361829607ab41b91bae14ef62c6c86d660b95cc4654d",
+      "bodyTextPrefix": "MEOW DAW Progresiones, reverse bass y export Nombre del proyecto",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
